@@ -1,0 +1,123 @@
+# Events
+These are used to create objects above the overworld's tiles, they have various unique functions and variables.
+
+## The Self Object
+Each event is handled using Lua's Object Oriented Programming 'Self' structure, this means all variables and functions in this 
+
+## Unique Variables
+
+## The Depth System
+
+### Uses_Depth
+
+## Unique Functions
+
+### OnInteract Function
+
+### AfterLoad Function
+
+### BeforeLoad Function
+
+### OnCollide Function
+
+
+`self.OnCollide()`
+
+**Description -**
+
+
+- OnCollide can be used to detect when a player enters the hitbox of an Event, however it does not continually run during collision.
+
+
+**Parameters -**
+
+
+- None
+
+
+**Returns -**
+
+
+- True if OnCollide has been called, the frame after will always be false.
+
+
+***
+## The Hitbox
+
+### Hitbox_Offset [Required]
+
+## The Sprite
+
+
+***
+### Sprite.Set Function
+
+`self.sprite.Set(str x)`
+
+
+**Description -**
+
+
+- Used to change the sprite after loading, the opposite of Sprite_Path.
+
+
+**Parameters -**
+
+
+- `x` The Sprite to set, can use normal string formatting.
+
+
+**Returns -**
+
+
+- Nothing
+
+
+***
+### Sprite_Path Variable [Required]
+
+`self.sprite_path = "0"`
+
+**Description -**
+
+
+- Used to change the sprite before loading, the opposite of Sprite.Set.
+
+
+**Parameters -**
+
+
+- `x` The Sprite to set, can use normal string formatting.
+
+
+**Returns -**
+
+
+- Nothing
+
+***
+### Sprite_Offset Variable [Required]
+
+
+`self.sprite_offset = {x = a, y = b}`
+
+**Description -**
+
+
+- Used to change the sprite before loading, the opposite of Sprite.Set.
+
+
+**Parameters -**
+
+
+- `a` `b` The x/y coordinate offset of the sprite, from the center of the sprite.
+
+
+**Returns -**
+
+
+- Nothing
+
+
+***
+### Sprite_Layer Variable
