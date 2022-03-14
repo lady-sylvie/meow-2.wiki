@@ -1,6 +1,10 @@
 # Events
 These are used to create objects above the overworld's tiles, they have various unique functions and variables.
 
+
+You cannot change required variables during the loading process.
+
+
 ## The Self Object
 Each event is handled using Lua's Object Oriented Programming 'Self' structure, this means all variables and functions in this 
 
@@ -16,6 +20,28 @@ Each event is handled using Lua's Object Oriented Programming 'Self' structure, 
 
 ### AfterLoad Function
 
+
+`self.AfterLoad()`
+
+**Description -**
+
+
+- AfterLoad is called after the loading process has begun.
+
+
+**Parameters -**
+
+
+- None
+
+
+**Returns -**
+
+
+- Nothing?
+
+
+***
 ### BeforeLoad Function
 
 
@@ -36,7 +62,7 @@ Each event is handled using Lua's Object Oriented Programming 'Self' structure, 
 **Returns -**
 
 
-- True if OnCollide has been called, the frame after will always be false.
+- Nothing?
 
 
 ***
