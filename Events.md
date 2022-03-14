@@ -18,6 +18,25 @@ Each event is handled using Lua's Object Oriented Programming 'Self' structure, 
 
 ### OnInteract Function
 
+**Description -**
+
+
+- OnInteract is called upon the player being within the `interaction_distance` and pressing `Interact`.
+
+
+**Parameters -**
+
+
+- None
+
+
+**Returns -**
+
+
+- Nothing?
+
+
+***
 ### AfterLoad Function
 
 
