@@ -83,3 +83,11 @@ self.animations = {
 ```
 ***
 ## Player Functions
+### Update
+**Usage -**
+`function Update()`
+Called every frame, use as normal.
+
+
+- `x`, `y` Distance from the bottom left of the players hitbox that the soul displays?
+***
