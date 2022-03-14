@@ -24,10 +24,6 @@ A string that contains the dynamic location of the `Sprites/` folder for the spe
 
 ## Unique Functions
 
-## The Depth System
-
-### Uses_Depth
-
 ### OnInteract Function
 
 **Description -**
@@ -200,3 +196,8 @@ A string that contains the dynamic location of the `Sprites/` folder for the spe
 
 ***
 ### Sprite_Layer Variable
+
+***
+## The Depth System
+
+### Uses_Depth
