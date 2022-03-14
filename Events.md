@@ -18,6 +18,28 @@ Each event is handled using Lua's Object Oriented Programming 'Self' structure, 
 
 ### BeforeLoad Function
 
+
+`self.BeforeLoad()`
+
+**Description -**
+
+
+- BeforeLoad is called before the loading process has begun, this is the same as within the Main function.
+
+
+**Parameters -**
+
+
+- None
+
+
+**Returns -**
+
+
+- True if OnCollide has been called, the frame after will always be false.
+
+
+***
 ### OnCollide Function
 
 
