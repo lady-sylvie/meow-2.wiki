@@ -6,7 +6,7 @@ You cannot change required variables during the loading process.
 
 
 ## The Self Object
-Each event is handled using Lua's Object Oriented Programming 'Self' structure, this means all variables and functions in this 
+Each event is handled using Lua's Object Oriented Programming 'Self' structure, and each event will perform on its own, with each event on the map being its own object, and will call functions accordingly.
 
 ## The Data Object
 
