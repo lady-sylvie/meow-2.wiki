@@ -8,13 +8,25 @@ You cannot change required variables during the loading process.
 ## The Self Object
 Each event is handled using Lua's Object Oriented Programming 'Self' structure, this means all variables and functions in this 
 
+## The Data Object
+
+### 
+
 ## Unique Variables
+
+### self.sprites_folder
+
+**Description -**
+
+
+A string that contains the dynamic location of the `Sprites/` folder for the specific event it's called in, useful for Sprite.Set(), as that will call from the mods main `Sprites/` folder.
+
+
+## Unique Functions
 
 ## The Depth System
 
 ### Uses_Depth
-
-## Unique Functions
 
 ### OnInteract Function
 
@@ -131,7 +143,7 @@ Each event is handled using Lua's Object Oriented Programming 'Self' structure, 
 **Parameters -**
 
 
-- `x` The Sprite to set, can use normal string formatting.
+- `x` The Sprite to set, can use normal string formatting, will search from the mods `Root/Sprites/` folder instead of the specific event, use self.sprites_folder if you want to use the events local sprites.
 
 
 **Returns -**
